@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="0irn, building things for the web" />
+<img src="assets/banner.svg" width="100%" alt="0irn, building things for the web" />
 
 <br><br>
 
@@ -12,7 +12,7 @@
 
 <img src="assets/h-stack.svg" width="100%" alt="Languages and tools" />
 
-<img src="assets/stack.svg" width="100%" alt="C#, .NET, TypeScript, JavaScript, React, Vite, HTML, CSS, Git" />
+<img src="assets/icons.svg" width="100%" alt="C#, .NET, TypeScript, JavaScript, React, Vite, HTML, CSS, Git" />
 
 <br><br>
 
